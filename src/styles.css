@@ -1,0 +1,225 @@
+/* Basic Resets */
+:root {
+    --primary: #2ecc71;
+    --secondary: #3498db;
+    --bg-dark: #1e293b;
+    --text-light: #f8fafc;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--text-light);
+    line-height: 1.5;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* ========================================= */
+/*       CHALLENGE: NAVBAR LAYOUT            */
+/* ========================================= */
+
+/* ========================================= */
+/*       CHALLENGE: NAVBAR LAYOUT            */
+/* ========================================= */
+
+.navbar {
+    /* TODO: Use Flexbox to create the navbar layout */
+    display: flex;
+    /* 1. Make the navbar a flex container */
+    justify-content: space-between;
+    /* 2. Space the logo and links apart */
+    align-items: center;
+    /* 3. Vertically align items in the center */
+    flex-wrap: wrap;
+    /* Allow wrapping for mobile menu */
+
+    background-color: rgba(30, 41, 59, 0.95);
+    padding: 1rem 2rem;
+    border-bottom: 1px solid #334155;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: -0.05em;
+    color: var(--primary);
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.nav-links {
+    /* TODO: Fix the navigation links layout */
+    display: flex;
+    /* 1. Display links in a row */
+    gap: 2rem;
+    /* 2. Add gap between links */
+}
+
+.nav-links a {
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+
+/* ========================================= */
+/*       CHALLENGE: HERO SECTION             */
+/* ========================================= */
+
+.hero {
+    /* TODO: Center the hero content */
+    display: flex;
+    /* 1. Make hero a flex container */
+    justify-content: center;
+    /* 2. Center content horizontally */
+    align-items: center;
+    /* 2. Center content vertically */
+    text-align: center;
+    /* 3. Set text-align to center */
+    flex-direction: column;
+
+    height: 80vh;
+    padding: 2rem;
+    background: radial-gradient(circle at top right, #334155 0%, transparent 40%);
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    line-height: 1.1;
+    background: linear-gradient(to right, #fff, #94a3b8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero p {
+    font-size: 1.25rem;
+    color: #94a3b8;
+    margin-bottom: 2rem;
+}
+
+.hero-buttons {
+    /* TODO: Layout the buttons */
+    display: flex;
+    /* 1. Use flex to arrange buttons */
+    gap: 1rem;
+    /* 2. Add gap between them */
+    justify-content: center;
+    /* 3. Center them horizontally */
+}
+
+.btn {
+    padding: 0.75rem 1.5rem;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    transition: transform 0.1s;
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
+
+.btn.primary {
+    background-color: var(--primary);
+    color: #0f172a;
+}
+
+.btn.secondary {
+    background-color: transparent;
+    border: 1px solid #475569;
+    color: var(--text-light);
+}
+
+/* ========================================= */
+/*       CHALLENGE: MEDIA QUERIES            */
+/* ========================================= */
+
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        /* TODO: Mobile Menu Layout */
+        display: none;
+        /* 3. Hide by default */
+        flex-direction: column;
+        /* 1. Display as column */
+        width: 100%;
+        margin-top: 1rem;
+        background-color: #334155;
+        padding: 1rem;
+        border-radius: 8px;
+    }
+
+    .nav-links.active {
+        /* TODO: Show the menu when active */
+        display: flex;
+    }
+
+    .navbar {
+        /* TODO: Navbar Flex Wrap */
+        flex-wrap: wrap;
+        /* Ensure navbar wraps */
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+}
+
+/* Feature Grid (Example - No edits needed here) */
+.features-preview {
+    padding: 4rem 2rem;
+    background-color: #0f172a;
+    text-align: center;
+}
+
+.feature-grid {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+}
+
+.feature-card {
+    background: #1e293b;
+    padding: 2rem;
+    border-radius: 8px;
+    width: 200px;
+    border: 1px solid #334155;
+}
